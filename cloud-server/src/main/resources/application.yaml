@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: cloud-server
+  cloud:
+    config:
+      server:
+        git:
+          uri: file:///D:/micro-services
+server:
+  port: 8888
+

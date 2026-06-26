@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: limits-services
+  config:
+    import: optional:configserver:http://localhost:8888
+  profile:
+    active: qa
+  cloud:
+    config:
+      profile: qa
+
+limits-services :
+  minimum : 10
+  maximum : 1000
+    
